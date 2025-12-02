@@ -1,0 +1,34 @@
+{
+	"schemaVersion": 1,
+	"id": "guest-mode",
+	"version": "${version}",
+	"name": "Guest Mode",
+	"description": "This is an example description! Tell everyone what your mod is about!",
+	"authors": [
+		"somyk"
+	],
+	"contact": {
+		"homepage": "https://fabricmc.net/",
+		"sources": "https://github.com/FabricMC/fabric-example-mod"
+	},
+	"license": "MPL 2.0",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+          "net.somyk.guest.GuestMode"
+		],
+		"fabric-datagen": [
+          "net.somyk.guest.GuestModeDataGenerator"
+		]
+	},
+	"mixins": [
+      "guest.mixins.json"
+	],
+    "accessWidener" : "guest.accesswidener",
+	"depends": {
+		"fabricloader": ">=0.17.2",
+		"minecraft": "~1.21.8",
+		"java": ">=21",
+		"fabric-api": "*"
+	}
+}

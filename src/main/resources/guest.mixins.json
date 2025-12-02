@@ -1,0 +1,41 @@
+{
+  "required": true,
+  "package": "net.somyk.guest.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [
+    "AbstractCriterionMixin",
+    "AllayBrainMixin",
+    "ArmadilloMixin",
+    "BadOmenStatusEffectMixin",
+    "EntityDetectorMixin",
+    "EntityMixin",
+    "EntitySelectorMixins$AbstractPressurePlateBlockMixin",
+    "EntitySelectorMixins$EntityPredicatesMixin",
+    "EntitySelectorMixins$EntityViewMixin",
+    "FallOnBlockMixin",
+    "HungerManagerMixin",
+    "InsideBlockMixin",
+    "LivingEntityMixin",
+    "MapStateMixin",
+    "PhantomSpawnerMixin",
+    "PlayerEntityMixin",
+    "PowderSnowBlockMixin",
+    "RangedWeaponItemMixin",
+    "SculkShriekerWarningManagerMixin",
+    "ServerChunkLoadingManagerMixin",
+    "ServerPlayerEntityMixin",
+    "ServerPlayerInteractionManagerMixin",
+    "ServerPlayNetworkHandlerMixin",
+    "ServerWaypointMixin",
+    "SleepManagerMixin",
+    "StepOnBlockMixin",
+    "VibrationListenerMixin",
+    "WardenEntityMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  },
+  "overwrites": {
+    "requireAnnotations": true
+	}
+}
