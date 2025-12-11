@@ -90,7 +90,7 @@ public abstract class PlayerEntityMixin {
     @Inject(method = "canInteractWithBlockAt", cancellable = true, at = @At("HEAD"))
     private void restrictBlockInteraction(BlockPos pos, double additionalRange, CallbackInfoReturnable<Boolean> cir) {
         if(isGuest(thisPlayer)) {
-            BlockState blockState = thisPlayer.getWorld().getBlockState(pos);
+            BlockState blockState = thisPlayer.getEntityWorld().getBlockState(pos);
             boolean allow = switch (blockState.getBlock()) {
                 case DoorBlock i -> true;
                 case LecternBlock i -> true;

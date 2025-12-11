@@ -8,7 +8,6 @@ import net.fabricmc.fabric.api.command.v2.CommandRegistrationCallback;
 import net.fabricmc.fabric.api.entity.event.v1.ServerPlayerEvents;
 import net.fabricmc.fabric.api.event.lifecycle.v1.ServerLifecycleEvents;
 import net.minecraft.entity.Entity;
-import net.minecraft.entity.player.PlayerEntity;
 import net.minecraft.predicate.entity.EntityPredicates;
 import net.minecraft.server.MinecraftServer;
 import net.minecraft.server.PlayerManager;
@@ -67,7 +66,7 @@ public class GuestMode implements ModInitializer {
     public static boolean isGuestNow(Entity entity) {
         boolean isGuest = false;
         if(!(entity instanceof ServerPlayerEntity playerEntity)) return isGuest;
-        if(modConfig.isNonWhitelistedAreGuests()) isGuest = !whitelist.isAllowed(playerEntity.getGameProfile());
+        if(modConfig.isNonWhitelistedAreGuests()) isGuest = !whitelist.isAllowed(playerEntity.getPlayerConfigEntry());
         else if(Permissions.check(playerEntity, modConfig.getGuestPermission())) isGuest = true;
         return isGuest;
     }

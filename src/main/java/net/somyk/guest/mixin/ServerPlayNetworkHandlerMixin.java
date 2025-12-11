@@ -67,7 +67,7 @@ public abstract class ServerPlayNetworkHandlerMixin {
     private boolean preventBlockInteraction(ServerPlayerEntity instance, BlockPos blockPos, double v, Operation<Boolean> original) {
         boolean canInteractWithBlockAt = original.call(instance, blockPos, v);
         if (isGuest(instance)) {
-            BlockState blockState = instance.getWorld().getBlockState(blockPos);
+            BlockState blockState = instance.getEntityWorld().getBlockState(blockPos);
             return canInteractWithBlockAt && switch (blockState.getBlock()) {
                 case DoorBlock i -> true;
                 case LecternBlock i -> true;
