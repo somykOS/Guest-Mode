@@ -16,7 +16,7 @@ import static net.somyk.guest.GuestMode.isGuest;
 public abstract class InsideBlockMixin {
 
     @Inject(method = "onEntityCollision", at = @At("HEAD"), cancellable = true)
-    private void cancelEntityInsideBlock(BlockState state, World world, BlockPos pos, Entity entity, EntityCollisionHandler handler, CallbackInfo ci) {
+    private void cancelEntityInsideBlock(BlockState state, World world, BlockPos pos, Entity entity, EntityCollisionHandler handler, boolean bl, CallbackInfo ci) {
         if(isGuest(entity)) ci.cancel();
     }
 
