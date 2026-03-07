@@ -3,13 +3,12 @@
 	"id": "guest-mode",
 	"version": "${version}",
 	"name": "Guest Mode",
-	"description": "This is an example description! Tell everyone what your mod is about!",
+	"description": "Restricts non-whitelisted players to guest mode with configurable permissions",
 	"authors": [
 		"somyk"
 	],
 	"contact": {
-		"homepage": "https://fabricmc.net/",
-		"sources": "https://github.com/FabricMC/fabric-example-mod"
+		"sources": "https://github.com/borukva/Guest-Mode"
 	},
 	"license": "MPL 2.0",
 	"environment": "*",
@@ -27,7 +26,7 @@
     "accessWidener" : "guest.accesswidener",
 	"depends": {
 		"fabricloader": ">=0.17.2",
-		"minecraft": "~1.21.8",
+		"minecraft": "~1.21.10",
 		"java": ">=21",
 		"fabric-api": "*"
 	}

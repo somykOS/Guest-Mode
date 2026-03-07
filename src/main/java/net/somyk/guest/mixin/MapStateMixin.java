@@ -24,7 +24,8 @@ public abstract class MapStateMixin {
     private void hideFromMap(RegistryEntry<MapDecorationType> type, @Nullable WorldAccess world, String key, double x, double z, double rotation, @Nullable Text text, Operation<Void> original) {
         if (type == MapDecorationTypes.PLAYER) {
             ServerPlayerEntity target = playerManager.getPlayer(key);
-            if(!isGuest(target)) original.call(type, world, key, x, z, rotation, text);
+            if(isGuest(target)) return;
         }
+        original.call(type, world, key, x, z, rotation, text);
     }
 }
